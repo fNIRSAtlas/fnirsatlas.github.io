@@ -4,11 +4,247 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>fNIRSAtlas</title>
+  <meta name="description" content="fNIRSAtlas: a large-scale open benchmark for functional near-infrared spectroscopy classification.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2145'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23fff'%3EfN%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #fff;
+      --fg: #1a1a1a;
+      --muted: #5f5f5f;
+      --link: #5b3f9e;
+      --line: #e2e0e8;
+      --panel: #f5f4f8;
+      --hero: #2a2145;
+    }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 3.5rem;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a {
+      color: var(--link);
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.25rem;
+      padding: 0.75rem max(1rem, calc((100% - 60rem) / 2));
+      background: var(--hero);
+    }
+    nav a {
+      color: #fff;
+      font-size: 0.9375rem;
+      text-decoration: none;
+    }
+    nav a:first-child {
+      margin-right: auto;
+      font-weight: 700;
+    }
+    header {
+      padding: 5rem 1rem;
+      background: var(--hero);
+      color: #fff;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.5rem, 8vw, 4rem);
+      line-height: 1.1;
+    }
+    header p {
+      max-width: 38rem;
+      margin: 0 auto 1.5rem;
+      font-size: 1.25rem;
+    }
+    .button {
+      display: inline-block;
+      margin: 0.25rem;
+      padding: 0.5rem 1.25rem;
+      border: 1px solid #fff;
+      border-radius: 2rem;
+      color: #fff;
+      text-decoration: none;
+    }
+    .button.primary {
+      background: #fff;
+      color: var(--hero);
+    }
+    .button.disabled {
+      border-color: #8d84a8;
+      color: #b5adc9;
+    }
+    main {
+      max-width: 60rem;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    section {
+      padding: 2.5rem 0 1rem;
+    }
+    h2 {
+      margin: 0 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.75rem;
+    }
+    h3 {
+      margin: 1.5rem 0 0.5rem;
+      font-size: 1.125rem;
+    }
+    p, ul, pre {
+      margin: 0 0 1rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    pre, code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.875rem;
+    }
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.375rem;
+      background: var(--panel);
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin-bottom: 1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      white-space: nowrap;
+    }
+    th, td {
+      padding: 0.375rem 0.625rem;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+    }
+    th {
+      background: var(--panel);
+    }
+    .num {
+      text-align: right;
+    }
+    tfoot td {
+      font-weight: 700;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+  </style>
 </head>
 <body>
-  <main>
+  <nav>
+    <a href="#top">fNIRSAtlas</a>
+    <a href="#about">About</a>
+    <a href="#code">Code</a>
+    <a href="#datasets">Datasets</a>
+    <a href="#citation">Citation</a>
+  </nav>
+  <header id="top">
     <h1>fNIRSAtlas</h1>
-    <p>GitHub Pages test site for the fNIRSAtlas organization.</p>
+    <p>A large-scale benchmark for functional near-infrared spectroscopy classification.</p>
+    <a class="button primary" href="https://github.com/fNIRSAtlas">Code</a>
+    <span class="button disabled">Paper (coming soon)</span>
+    <a class="button" href="#citation">Cite</a>
+  </header>
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>fNIRSAtlas is the largest open benchmark for fNIRS classification: 23 classification tasks from 19 public data collections, with 375 unique participants and 29,438 epochs. A single automated pipeline takes every task from raw data to evaluation, under both cross-subject and within-subject protocols.</p>
+      <img src="./assets/visual-abstract.png" width="1600" height="851" alt="Six task suites (motor, mental arithmetic, motor imagery, n-back, emotion, miscellaneous) feed a standardized data format and any ML model, evaluated with cross-subject and within-subject splits.">
+      <h3>Features</h3>
+      <ul>
+        <li>Automatic download, preprocessing, and classification</li>
+        <li>Nested cross-validation for evaluation and hyperparameter search</li>
+        <li>Baselines: LDA, ANN, CNN, LSTM, EEGNet, DCN, MultiRocketHydra, fNIRS-T, fNIRSNet23, fNIRSNet24</li>
+        <li>Run your own PyTorch or scikit-learn models</li>
+        <li>Statistical comparison between models</li>
+        <li>Processed data readable with no heavy dependencies</li>
+      </ul>
+      <h3>License</h3>
+      <p>Code: MIT. Datasets keep their original licenses, listed <a href="#datasets">below</a>. Check them before use, some restrict derivatives or commercial use.</p>
+    </section>
+    <section id="code">
+      <h2>Code</h2>
+      <p>Source, documentation, and examples are on <a href="https://github.com/fNIRSAtlas">GitHub</a>.</p>
+      <h3>Install</h3>
+      <pre><code>pip install "fnirsatlas[all]"</code></pre>
+      <h3>Run a suite</h3>
+      <p>From a repository checkout. Downloads, processes, and classifies the data.</p>
+      <pre><code>python scripts/run_all.py --suite ma</code></pre>
+      <h3>Load processed data</h3>
+      <pre><code>from fnirsatlas.io import fNIRSAtlasDataset
+
+ds = fNIRSAtlasDataset("bnci")
+X, y, groups, info = ds.as_tuple()</code></pre>
+    </section>
+    <section id="datasets">
+      <h2>Datasets</h2>
+      <p>The pipeline fetches data from its original sources. Raw data takes about 60 GB, processed data about 800 MB.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Dataset</th><th>Suite</th><th class="num">Subjects</th><th class="num">Epochs</th><th class="num">Channels</th><th class="num">Conditions</th><th class="num">Hz</th><th>Device</th><th>License</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Buccino2016</td><td>Motor</td><td class="num">15</td><td class="num">1500</td><td class="num">68</td><td class="num">4</td><td class="num">10.4</td><td>NIRx NIRScout 8-16</td><td>CC BY 4.0</td></tr>
+            <tr><td>Bak2019</td><td>Motor</td><td class="num">30</td><td class="num">2250</td><td class="num">40</td><td class="num">3</td><td class="num">13.3</td><td>Shimadzu LIGHTNIRS</td><td>CC BY 4.0</td></tr>
+            <tr><td>Ortega2020</td><td>Motor</td><td class="num">14</td><td class="num">356</td><td class="num">48</td><td class="num">3</td><td class="num">12.5</td><td>NIRx NIRScout</td><td>MIT</td></tr>
+            <tr><td>Luke2021</td><td>Motor</td><td class="num">5</td><td class="num">450</td><td class="num">40</td><td class="num">3</td><td class="num">7.8</td><td>NIRx NIRScout 16x24</td><td>Other (open)</td></tr>
+            <tr><td>Cockx2023</td><td>Motor</td><td class="num">24</td><td class="num">1844</td><td class="num">48</td><td class="num">16</td><td class="num">50</td><td>Artinis Brite24</td><td>CC BY-SA 4.0</td></tr>
+            <tr><td>Guevara2024</td><td>Motor</td><td class="num">20</td><td class="num">395</td><td class="num">44</td><td class="num">2</td><td class="num">50</td><td>Artinis Brite MKII</td><td>CC BY 4.0</td></tr>
+            <tr><td>Luke2024b</td><td>Motor</td><td class="num">10</td><td class="num">1081</td><td class="num">128</td><td class="num">4</td><td class="num">8.9</td><td>NIRx NIRScout</td><td>CC BY 4.0</td></tr>
+            <tr><td>Gao2024</td><td>Motor</td><td class="num">12</td><td class="num">1080</td><td class="num">200</td><td class="num">2</td><td class="num">8.7</td><td>NIRx NIRSport2 16x16</td><td>CC0</td></tr>
+            <tr><td>Bnci</td><td>Mental arithmetic</td><td class="num">8</td><td class="num">348</td><td class="num">104</td><td class="num">2</td><td class="num">10</td><td>Hitachi ETG-4000</td><td>CC BY-ND 4.0</td></tr>
+            <tr><td>Shin2016 (ma)</td><td>Mental arithmetic</td><td class="num">29</td><td class="num">1740</td><td class="num">72</td><td class="num">2</td><td class="num">10</td><td>NIRx NIRScout</td><td>GPL-3.0</td></tr>
+            <tr><td>Shin2018b</td><td>Mental arithmetic</td><td class="num">12</td><td class="num">720</td><td class="num">18</td><td class="num">2</td><td class="num">10</td><td>NIRx NIRScout</td><td>CC BY 4.0</td></tr>
+            <tr><td>Shin2019 (ma)</td><td>Mental arithmetic</td><td class="num">18</td><td class="num">1620</td><td class="num">32</td><td class="num">3</td><td class="num">13.3</td><td>Shimadzu LIGHTNIRS</td><td>CC BY 4.0</td></tr>
+            <tr><td>Shin2016 (mi)</td><td>Motor imagery</td><td class="num">29</td><td class="num">1740</td><td class="num">72</td><td class="num">2</td><td class="num">10</td><td>NIRx NIRScout</td><td>GPL-3.0</td></tr>
+            <tr><td>Shin2019 (mi)</td><td>Motor imagery</td><td class="num">18</td><td class="num">1620</td><td class="num">32</td><td class="num">3</td><td class="num">13.3</td><td>Shimadzu LIGHTNIRS</td><td>CC BY 4.0</td></tr>
+            <tr><td>Yi2025</td><td>Motor imagery</td><td class="num">18</td><td class="num">5735</td><td class="num">48</td><td class="num">8</td><td class="num">7.8</td><td>NIRx NIRScout</td><td>CC BY 4.0</td></tr>
+            <tr><td>Herff2014</td><td>N-back</td><td class="num">10</td><td class="num">300</td><td class="num">16</td><td class="num">3</td><td class="num">25</td><td>Artinis Oxymon Mark III</td><td>On request</td></tr>
+            <tr><td>Shin2018 (n-back)</td><td>N-back</td><td class="num">26</td><td class="num">702</td><td class="num">72</td><td class="num">3</td><td class="num">10</td><td>NIRx NIRScout</td><td>CC BY 4.0</td></tr>
+            <tr><td>Huang2021</td><td>N-back</td><td class="num">68</td><td class="num">1088</td><td class="num">4</td><td class="num">4</td><td class="num">5.2</td><td>ISS Imagent</td><td>CC BY 4.0</td></tr>
+            <tr><td>Nemo (empe)</td><td>Emotion</td><td class="num">31</td><td class="num">1203</td><td class="num">48</td><td class="num">4</td><td class="num">50</td><td>Artinis Brite24</td><td>CC BY-NC 4.0</td></tr>
+            <tr><td>Nemo (afim)</td><td>Emotion</td><td class="num">31</td><td class="num">718</td><td class="num">48</td><td class="num">4</td><td class="num">50</td><td>Artinis Brite24</td><td>CC BY-NC 4.0</td></tr>
+            <tr><td>Shin2018 (wg)</td><td>Misc</td><td class="num">26</td><td class="num">1560</td><td class="num">72</td><td class="num">2</td><td class="num">10</td><td>NIRx NIRScout</td><td>CC BY 4.0</td></tr>
+            <tr><td>Shader2021</td><td>Misc</td><td class="num">8</td><td class="num">368</td><td class="num">104</td><td class="num">3</td><td class="num">3.9</td><td>NIRx NIRScout</td><td>CC BY 4.0</td></tr>
+            <tr><td>Luke2024a</td><td>Misc</td><td class="num">17</td><td class="num">1020</td><td class="num">50</td><td class="num">3</td><td class="num">5.2</td><td>NIRx NIRScoutX</td><td>CC BY 4.0</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td>Total</td><td></td><td class="num">375</td><td class="num">29438</td><td></td><td></td><td></td><td></td><td></td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="muted">Subjects total counts unique participants. Epochs and conditions cover all recorded conditions. Herff2014: access granted automatically after signing a form.</p>
+    </section>
+    <section id="citation">
+      <h2>Citation</h2>
+      <pre><code>@inproceedings{makela2026fnirsatlas,
+  title     = {fNIRSAtlas: A Large-Scale Benchmark for Functional Near-Infrared Spectroscopy Classification},
+  author    = {M{\"a}kel{\"a}, Kalle and Ruotsalo, Tuukka},
+  booktitle = {Advances in Neural Information Processing Systems, Datasets and Benchmarks Track},
+  year      = {2026}
+}</code></pre>
+    </section>
   </main>
 </body>
 </html>

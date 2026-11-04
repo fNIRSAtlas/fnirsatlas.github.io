@@ -1,2 +1,2 @@
 # fnirsatlas.github.io
-Test GitHub Pages site for fNIRSAtlas
+Landing page for fNIRSAtlas, served at https://fnirsatlas.github.io
