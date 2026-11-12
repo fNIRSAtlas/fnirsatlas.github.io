@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>fNIRSAtlas</title>
   <meta name="description" content="fNIRSAtlas: a large-scale open benchmark for functional near-infrared spectroscopy classification.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a2145'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23fff'%3EfN%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="./assets/fnirsatlas-logo.svg">
   <style>
     :root {
       --bg: #fff;
@@ -54,6 +54,12 @@
       color: #fff;
       text-align: center;
     }
+    .logo {
+      width: 9rem;
+      margin: 0 auto 1.5rem;
+      border-radius: 1.5rem;
+      background: #fff;
+    }
     h1 {
       margin: 0 0 0.75rem;
       font-size: clamp(2.5rem, 8vw, 4rem);
@@ -76,10 +82,6 @@
     .button.primary {
       background: #fff;
       color: var(--hero);
-    }
-    .button.disabled {
-      border-color: #8d84a8;
-      color: #b5adc9;
     }
     main {
       max-width: 60rem;
@@ -159,10 +161,11 @@
     <a href="#citation">Citation</a>
   </nav>
   <header id="top">
+    <img class="logo" src="./assets/fnirsatlas-logo.svg" width="480" height="480" alt="">
     <h1>fNIRSAtlas</h1>
     <p>A large-scale benchmark for functional near-infrared spectroscopy classification.</p>
     <a class="button primary" href="https://github.com/kalomak/fNIRSAtlas">Code</a>
-    <span class="button disabled">Paper (coming soon)</span>
+    <a class="button" href="https://arxiv.org/abs/2611.10082">Paper</a>
     <a class="button" href="#citation">Cite</a>
   </header>
   <main>
@@ -242,7 +245,9 @@ X, y, groups, info = ds.as_tuple()</code></pre>
   title     = {fNIRSAtlas: A Large-Scale Benchmark for Functional Near-Infrared Spectroscopy Classification},
   author    = {M{\"a}kel{\"a}, Kalle and Ruotsalo, Tuukka},
   booktitle = {Advances in Neural Information Processing Systems, Datasets and Benchmarks Track},
-  year      = {2026}
+  year      = {2026},
+  eprint    = {2611.10082},
+  archivePrefix = {arXiv}
 }</code></pre>
     </section>
   </main>
