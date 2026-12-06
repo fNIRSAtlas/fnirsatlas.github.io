@@ -1,0 +1,231 @@
+dataset,n_classes,model,accuracy_mean,accuracy_std
+Buccino2016,4,LDA,45.2,4.8
+Buccino2016,4,ANN,41.3,3.7
+Buccino2016,4,CNN,41.6,4.2
+Buccino2016,4,LSTM,41.4,4.3
+Buccino2016,4,EEGNet,43.8,5.4
+Buccino2016,4,DCN,44.1,4.8
+Buccino2016,4,MultiRocketHydra,41.3,4.4
+Buccino2016,4,fNIRS-T,42.7,3.9
+Buccino2016,4,fNIRSNet23,48.5,6.0
+Buccino2016,4,fNIRSNet24,38.7,4.0
+Bak2019,2,LDA,82.3,4.4
+Bak2019,2,ANN,79.4,4.9
+Bak2019,2,CNN,78.4,4.7
+Bak2019,2,LSTM,77.1,4.6
+Bak2019,2,EEGNet,81.9,4.7
+Bak2019,2,DCN,82.1,4.2
+Bak2019,2,MultiRocketHydra,78.6,3.9
+Bak2019,2,fNIRS-T,80.5,4.3
+Bak2019,2,fNIRSNet23,83.0,4.3
+Bak2019,2,fNIRSNet24,79.1,4.6
+Ortega2020,2,LDA,63.3,7.4
+Ortega2020,2,ANN,61.2,5.3
+Ortega2020,2,CNN,60.0,8.8
+Ortega2020,2,LSTM,57.1,7.9
+Ortega2020,2,EEGNet,65.4,7.5
+Ortega2020,2,DCN,64.5,8.3
+Ortega2020,2,MultiRocketHydra,56.8,5.5
+Ortega2020,2,fNIRS-T,56.0,6.8
+Ortega2020,2,fNIRSNet23,65.4,7.3
+Ortega2020,2,fNIRSNet24,49.9,5.7
+Luke2021,2,LDA,82.3,9.2
+Luke2021,2,ANN,81.9,9.9
+Luke2021,2,CNN,80.5,9.8
+Luke2021,2,LSTM,79.3,10.2
+Luke2021,2,EEGNet,81.0,9.0
+Luke2021,2,DCN,79.9,8.5
+Luke2021,2,MultiRocketHydra,76.1,9.3
+Luke2021,2,fNIRS-T,79.3,11.7
+Luke2021,2,fNIRSNet23,84.2,8.9
+Luke2021,2,fNIRSNet24,75.2,11.4
+Cockx2023,2,LDA,84.7,4.9
+Cockx2023,2,ANN,84.2,4.4
+Cockx2023,2,CNN,82.4,5.9
+Cockx2023,2,LSTM,81.7,3.2
+Cockx2023,2,EEGNet,84.4,5.7
+Cockx2023,2,DCN,83.8,5.4
+Cockx2023,2,MultiRocketHydra,84.9,5.7
+Cockx2023,2,fNIRS-T,85.1,4.9
+Cockx2023,2,fNIRSNet23,83.8,4.6
+Cockx2023,2,fNIRSNet24,79.8,3.1
+Guevara2024,2,LDA,67.6,5.9
+Guevara2024,2,ANN,65.9,5.2
+Guevara2024,2,CNN,64.9,6.1
+Guevara2024,2,LSTM,64.3,6.4
+Guevara2024,2,EEGNet,65.8,6.1
+Guevara2024,2,DCN,66.1,5.4
+Guevara2024,2,MultiRocketHydra,63.5,4.3
+Guevara2024,2,fNIRS-T,62.2,4.8
+Guevara2024,2,fNIRSNet23,66.3,5.8
+Guevara2024,2,fNIRSNet24,60.0,5.5
+Luke2024b,2,LDA,53.9,2.9
+Luke2024b,2,ANN,52.2,3.1
+Luke2024b,2,CNN,54.2,1.7
+Luke2024b,2,LSTM,51.2,2.8
+Luke2024b,2,EEGNet,52.9,4.7
+Luke2024b,2,DCN,51.5,3.6
+Luke2024b,2,MultiRocketHydra,50.2,3.1
+Luke2024b,2,fNIRS-T,52.1,3.0
+Luke2024b,2,fNIRSNet23,53.1,3.3
+Luke2024b,2,fNIRSNet24,52.0,4.0
+Gao2024,2,LDA,67.9,9.2
+Gao2024,2,ANN,69.1,9.0
+Gao2024,2,CNN,68.7,8.5
+Gao2024,2,LSTM,64.2,6.9
+Gao2024,2,EEGNet,69.7,9.4
+Gao2024,2,DCN,69.0,7.4
+Gao2024,2,MultiRocketHydra,65.2,7.6
+Gao2024,2,fNIRS-T,66.7,7.2
+Gao2024,2,fNIRSNet23,71.3,8.5
+Gao2024,2,fNIRSNet24,68.6,9.1
+Bnci,2,LDA,80.0,11.5
+Bnci,2,ANN,86.5,9.2
+Bnci,2,CNN,87.0,6.6
+Bnci,2,LSTM,84.9,10.8
+Bnci,2,EEGNet,82.3,11.0
+Bnci,2,DCN,84.3,10.6
+Bnci,2,MultiRocketHydra,78.3,10.1
+Bnci,2,fNIRS-T,85.5,9.0
+Bnci,2,fNIRSNet23,84.7,9.3
+Bnci,2,fNIRSNet24,83.0,9.1
+Shin2016 (ma),2,LDA,68.4,3.2
+Shin2016 (ma),2,ANN,67.6,2.6
+Shin2016 (ma),2,CNN,63.4,3.8
+Shin2016 (ma),2,LSTM,62.7,3.9
+Shin2016 (ma),2,EEGNet,68.4,2.6
+Shin2016 (ma),2,DCN,66.3,3.2
+Shin2016 (ma),2,MultiRocketHydra,68.2,3.4
+Shin2016 (ma),2,fNIRS-T,66.6,2.7
+Shin2016 (ma),2,fNIRSNet23,69.7,3.6
+Shin2016 (ma),2,fNIRSNet24,63.3,3.0
+Shin2018b,2,LDA,66.4,7.2
+Shin2018b,2,ANN,66.7,6.2
+Shin2018b,2,CNN,62.8,5.3
+Shin2018b,2,LSTM,63.8,4.6
+Shin2018b,2,EEGNet,68.3,4.8
+Shin2018b,2,DCN,67.4,4.2
+Shin2018b,2,MultiRocketHydra,66.4,6.6
+Shin2018b,2,fNIRS-T,68.4,6.5
+Shin2018b,2,fNIRSNet23,70.2,5.9
+Shin2018b,2,fNIRSNet24,64.1,5.1
+Shin2019 (ma),2,LDA,68.3,5.0
+Shin2019 (ma),2,ANN,65.1,4.4
+Shin2019 (ma),2,CNN,61.4,5.5
+Shin2019 (ma),2,LSTM,60.3,2.9
+Shin2019 (ma),2,EEGNet,65.1,4.6
+Shin2019 (ma),2,DCN,64.1,5.5
+Shin2019 (ma),2,MultiRocketHydra,66.0,5.9
+Shin2019 (ma),2,fNIRS-T,64.8,5.2
+Shin2019 (ma),2,fNIRSNet23,67.9,4.9
+Shin2019 (ma),2,fNIRSNet24,61.5,4.6
+Shin2016 (mi),2,LDA,55.0,2.7
+Shin2016 (mi),2,ANN,53.5,2.2
+Shin2016 (mi),2,CNN,52.0,2.1
+Shin2016 (mi),2,LSTM,49.9,2.4
+Shin2016 (mi),2,EEGNet,55.7,2.7
+Shin2016 (mi),2,DCN,54.6,2.2
+Shin2016 (mi),2,MultiRocketHydra,52.4,2.0
+Shin2016 (mi),2,fNIRS-T,51.9,2.1
+Shin2016 (mi),2,fNIRSNet23,54.1,3.0
+Shin2016 (mi),2,fNIRSNet24,49.9,2.8
+Shin2019 (mi),2,LDA,54.4,4.9
+Shin2019 (mi),2,ANN,52.8,4.8
+Shin2019 (mi),2,CNN,52.6,4.1
+Shin2019 (mi),2,LSTM,52.9,4.6
+Shin2019 (mi),2,EEGNet,54.3,4.9
+Shin2019 (mi),2,DCN,54.5,4.4
+Shin2019 (mi),2,MultiRocketHydra,55.2,5.2
+Shin2019 (mi),2,fNIRS-T,53.9,4.4
+Shin2019 (mi),2,fNIRSNet23,55.1,4.8
+Shin2019 (mi),2,fNIRSNet24,52.0,3.7
+Yi2025,3,LDA,35.3,1.4
+Yi2025,3,ANN,33.9,1.4
+Yi2025,3,CNN,34.0,1.6
+Yi2025,3,LSTM,33.5,1.9
+Yi2025,3,EEGNet,34.3,2.0
+Yi2025,3,DCN,34.7,1.7
+Yi2025,3,MultiRocketHydra,34.3,1.3
+Yi2025,3,fNIRS-T,34.0,2.0
+Yi2025,3,fNIRSNet23,34.5,1.6
+Yi2025,3,fNIRSNet24,33.4,1.3
+Herff2014,3,LDA,35.5,5.2
+Herff2014,3,ANN,34.0,5.4
+Herff2014,3,CNN,34.9,6.7
+Herff2014,3,LSTM,36.7,6.5
+Herff2014,3,EEGNet,37.2,5.2
+Herff2014,3,DCN,35.8,4.1
+Herff2014,3,MultiRocketHydra,47.5,3.6
+Herff2014,3,fNIRS-T,36.3,5.6
+Herff2014,3,fNIRSNet23,36.4,5.1
+Herff2014,3,fNIRSNet24,35.2,6.8
+Shin2018 (nback),3,LDA,47.9,4.4
+Shin2018 (nback),3,ANN,46.7,3.4
+Shin2018 (nback),3,CNN,45.0,4.0
+Shin2018 (nback),3,LSTM,37.8,4.3
+Shin2018 (nback),3,EEGNet,46.5,4.8
+Shin2018 (nback),3,DCN,47.9,4.7
+Shin2018 (nback),3,MultiRocketHydra,48.2,4.6
+Shin2018 (nback),3,fNIRS-T,42.2,4.8
+Shin2018 (nback),3,fNIRSNet23,49.0,4.7
+Shin2018 (nback),3,fNIRSNet24,36.4,3.4
+Huang2021,4,LDA,34.5,2.6
+Huang2021,4,ANN,30.1,2.6
+Huang2021,4,CNN,30.3,3.0
+Huang2021,4,LSTM,25.6,2.8
+Huang2021,4,EEGNet,33.7,2.6
+Huang2021,4,DCN,33.3,2.4
+Huang2021,4,MultiRocketHydra,32.4,3.1
+Huang2021,4,fNIRS-T,30.3,2.4
+Huang2021,4,fNIRSNet23,34.2,2.6
+Huang2021,4,fNIRSNet24,29.2,2.6
+Nemo (empe),4,LDA,26.4,2.3
+Nemo (empe),4,ANN,25.3,2.9
+Nemo (empe),4,CNN,26.5,3.0
+Nemo (empe),4,LSTM,27.1,2.6
+Nemo (empe),4,EEGNet,26.4,3.7
+Nemo (empe),4,DCN,27.0,2.0
+Nemo (empe),4,MultiRocketHydra,26.4,2.5
+Nemo (empe),4,fNIRS-T,27.4,2.3
+Nemo (empe),4,fNIRSNet23,26.3,2.7
+Nemo (empe),4,fNIRSNet24,25.8,2.8
+Nemo (afim),4,LDA,26.9,3.3
+Nemo (afim),4,ANN,26.3,2.4
+Nemo (afim),4,CNN,26.1,3.0
+Nemo (afim),4,LSTM,24.1,2.4
+Nemo (afim),4,EEGNet,25.0,3.2
+Nemo (afim),4,DCN,25.4,2.6
+Nemo (afim),4,MultiRocketHydra,24.3,3.1
+Nemo (afim),4,fNIRS-T,26.3,3.9
+Nemo (afim),4,fNIRSNet23,27.2,3.4
+Nemo (afim),4,fNIRSNet24,25.2,3.1
+Shin2018 (wg),2,LDA,64.7,2.9
+Shin2018 (wg),2,ANN,63.2,2.5
+Shin2018 (wg),2,CNN,59.2,4.6
+Shin2018 (wg),2,LSTM,60.3,3.2
+Shin2018 (wg),2,EEGNet,64.5,2.8
+Shin2018 (wg),2,DCN,62.9,3.0
+Shin2018 (wg),2,MultiRocketHydra,65.1,2.9
+Shin2018 (wg),2,fNIRS-T,62.0,3.5
+Shin2018 (wg),2,fNIRSNet23,67.0,2.8
+Shin2018 (wg),2,fNIRSNet24,59.6,3.3
+Shader2021,3,LDA,48.9,7.7
+Shader2021,3,ANN,46.7,8.4
+Shader2021,3,CNN,47.9,6.0
+Shader2021,3,LSTM,48.9,7.6
+Shader2021,3,EEGNet,50.2,8.9
+Shader2021,3,DCN,48.4,9.2
+Shader2021,3,MultiRocketHydra,47.8,9.1
+Shader2021,3,fNIRS-T,51.6,5.4
+Shader2021,3,fNIRSNet23,51.7,7.3
+Shader2021,3,fNIRSNet24,45.8,5.2
+Luke2024a,3,LDA,47.0,4.3
+Luke2024a,3,ANN,44.8,4.9
+Luke2024a,3,CNN,41.0,4.7
+Luke2024a,3,LSTM,37.1,4.0
+Luke2024a,3,EEGNet,43.6,5.1
+Luke2024a,3,DCN,44.6,4.1
+Luke2024a,3,MultiRocketHydra,43.3,4.8
+Luke2024a,3,fNIRS-T,43.9,4.0
+Luke2024a,3,fNIRSNet23,45.7,5.0
+Luke2024a,3,fNIRSNet24,37.5,4.2
